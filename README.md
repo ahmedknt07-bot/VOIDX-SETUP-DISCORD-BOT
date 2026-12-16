@@ -37,3 +37,4 @@ Le script modifie les permissions de tout le serveur. À essayer d'abord sur un 
 ## Contexte
 
 Projet personnel réalisé pour la communauté VoidX, développé sous Android avec Pydroid 3. Il est complété par le bot [VoidX Live Monitor](../voidx-live-monitor).
+© 2026 Ali Loghmi. Tous droits réservés.
